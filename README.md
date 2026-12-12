@@ -2,7 +2,22 @@
 
 Gym Tracker es una aplicación web para anotar tus entrenamientos, armar tus rutinas y seguir tu progreso físico. Está hecha para usarla en el celular, en el gimnasio: pantalla oscura, navegación inferior y los registros guardados en el propio dispositivo cuando la señal es mala.
 
-**Demostración:** [https://scorpwik.github.io/tracker-de-gimnasio/](https://scorpwik.github.io/tracker-de-gimnasio/)
+[![Demo en vivo](https://img.shields.io/badge/Demo-en%20vivo-2ea44f?style=for-the-badge)](https://scorpwik.github.io/tracker-de-gimnasio/) &nbsp; [scorpwik.github.io/tracker-de-gimnasio](https://scorpwik.github.io/tracker-de-gimnasio/) (público, sin login)
+
+<table>
+  <tr>
+    <td><img src="docs/capturas/hoy-escritorio.png" alt="Pestaña Hoy en escritorio" width="420"></td>
+    <td><img src="docs/capturas/hoy-movil.png" alt="Pestaña Hoy en el celular" width="170"></td>
+    <td><img src="docs/capturas/rutinas-movil.png" alt="Pestaña Rutinas en el celular" width="170"></td>
+  </tr>
+  <tr>
+    <td align="center">Hoy (escritorio)</td>
+    <td align="center">Hoy (celular)</td>
+    <td align="center">Rutinas (celular)</td>
+  </tr>
+</table>
+
+Proyecto personal de **Joshua Lozada**. Stack: React 19, Vite, Firebase opcional y PWA.
 
 ## Qué hace
 
